@@ -1254,3 +1254,8 @@ a:hover { color: var(--accent); }
   text-decoration: underline; text-underline-offset: 3px;
 }
 .foot__cookies:hover { color: var(--ink); }
+
+/* Trabajo en equipo: cierre de «Cómo trabajo», a todo el ancho debajo de los cuatro pilares */
+.proceso__equipo { margin-top: 2.5rem; padding-top: 2rem; border-top: 1px solid var(--line); max-width: 52rem; }
+.proceso__equipo h3 { margin: 0 0 .6rem; font-family: var(--display); font-weight: 500; font-size: 1.25rem; letter-spacing: -.03em; color: var(--deep); }
+.proceso__equipo p { margin: 0; color: var(--ink-2); }

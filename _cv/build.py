@@ -22,7 +22,7 @@ CSS = """
 @page { size: A4; margin: 13mm 15mm 12mm; }
 * { box-sizing: border-box; }
 html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-body { margin: 0; font: 400 8.8pt/1.47 'Avenir Next', 'Helvetica Neue', Arial, sans-serif; color: #1a1a1a; }
+body { margin: 0; font: 400 8.8pt/1.45 'Avenir Next', 'Helvetica Neue', Arial, sans-serif; color: #1a1a1a; }
 a { color: inherit; text-decoration: none; }
 b { font-weight: 700; }
 
@@ -169,8 +169,9 @@ def frontend_es():
         "Magento 2 / Adobe Commerce para marcas líderes del retail en Latinoamérica, dentro de una "
         "trayectoria de doce años en diseño digital.</p>",
         "<p>Trabajo con el cliente desde la definición: diseño la interfaz en Figma, la programo y "
-        "la reviso con agentes propios en Claude Code, conectados a Figma por MCP. Un solo "
-        "responsable de punta a punta, sin traspaso entre diseño y desarrollo.</p>",
+        "la reviso con agentes propios en Claude Code, conectados a Figma por MCP. Sin "
+        "traspaso entre diseño y desarrollo, y trabajando con el equipo y el cliente en cada "
+        "etapa.</p>",
         "<p>Adobe Certified Expert: Adobe Commerce Front End Developer.</p>",
         "<h2>Habilidades</h2>",
         habilidades([
@@ -184,6 +185,8 @@ def frontend_es():
             ("IA aplicada", "Claude Code, agentes de IA propios, skills, MCP (Model Context "
              "Protocol) de Figma"),
             ("Herramientas", "Git, GitLab, Jira, Grunt, Chrome DevTools, Lighthouse"),
+            ("Equipo", "Liderazgo de un equipo de tres frontends, sprints en Jira, revisión de "
+             "entregas, trabajo directo con clientes"),
             ("Estudiando", "React"),
             ("Idiomas", IDIOMA_ES),
         ]),
@@ -269,7 +272,8 @@ def frontend_en():
         "career in digital design.</p>",
         "<p>I work with the client from the definition stage: I design the interface in Figma, "
         "code it and review it with my own agents in Claude Code, connected to Figma through MCP. "
-        "One person responsible end to end, with no handoff between design and development.</p>",
+        "No handoff between design and development, and working with the team and the client at "
+        "every stage.</p>",
         "<p>Adobe Certified Expert: Adobe Commerce Front End Developer.</p>",
         "<h2>Skills</h2>",
         habilidades([
@@ -283,6 +287,8 @@ def frontend_en():
             ("Applied AI", "Claude Code, custom AI agents, skills, Figma MCP (Model Context "
              "Protocol)"),
             ("Tools", "Git, GitLab, Jira, Grunt, Chrome DevTools, Lighthouse"),
+            ("Teamwork", "Led a team of three frontend developers, sprints in Jira, reviewing "
+             "deliverables, working directly with clients"),
             ("Studying", "React"),
             ("Languages", IDIOMA_EN),
         ]),
@@ -380,6 +386,8 @@ def diseno_es():
              "sistemas de theming, compatibilidad cross-browser y cross-device"),
             ("IA aplicada", "Claude Code, agentes de IA propios que revisan heurísticas, "
              "accesibilidad y UX writing, skills, MCP (Model Context Protocol) de Figma"),
+            ("Equipo", "Liderazgo de un equipo de tres frontends, sprints en Jira, revisión de "
+             "entregas, trabajo directo con clientes"),
             ("Estudiando", "React"),
             ("Idiomas", IDIOMA_ES),
         ]),
@@ -473,6 +481,8 @@ def diseno_en():
              "theming systems, cross-browser and cross-device compatibility"),
             ("Applied AI", "Claude Code, custom AI agents that review heuristics, accessibility "
              "and UX writing, skills, Figma MCP (Model Context Protocol)"),
+            ("Teamwork", "Led a team of three frontend developers, sprints in Jira, reviewing "
+             "deliverables, working directly with clients"),
             ("Studying", "React"),
             ("Languages", IDIOMA_EN),
         ]),
@@ -578,8 +588,7 @@ CARTAS = {
         "Argentina, Brasil, Chile, Perú, México y Colombia. Para New Balance Chile y Sparta diseñé "
         "la interfaz en Figma y desarrollé el theme desde cero, desde la definición con el cliente "
         "hasta la puesta en producción. También creé el theme base de la agencia para reducir los "
-        "tiempos de maquetado del equipo, lideré ese proyecto con tres desarrolladores y coordiné "
-        "las 42 auditorías de frontend con las que el área comercial sustentaba sus propuestas.",
+        "tiempos de maquetado de todo el equipo.",
         "Trabajo sin traspaso entre diseño y desarrollo: la misma persona que define la interfaz "
         "la lleva a código, de modo que cada decisión se toma sabiendo qué es implementable. Uso "
         "Claude Code con agentes propios, conectados a Figma por MCP, para la primera versión y la "
@@ -587,6 +596,12 @@ CARTAS = {
         "una landing B2B que diseñé como desafío para Avature: la probé en un prototipo funcional "
         "en código y, antes de entregarla, cuatro agentes que escribí la revisaron contra las "
         "heurísticas de Nielsen, WCAG 2.2 AA, pautas de UX writing y el brief.",
+        "Cubrir las dos etapas no significa trabajar aislado. En Improntus lideré el desarrollo del "
+        "theme base con un equipo de tres frontends: definí el alcance, repartí las tareas por "
+        "sprints, expliqué los objetivos a cada integrante y revisé sus entregas. También coordiné "
+        "las 42 auditorías de frontend con las que el área comercial sustentaba sus propuestas, "
+        "repartidas entre el equipo. Explicarle una decisión de diseño a un desarrollador, o una "
+        "limitación técnica a un cliente, es parte del trabajo.",
         "Soy Adobe Certified Expert: Adobe Commerce Front End Developer y tengo nivel de inglés B2. "
         "En mi portfolio, aguscamps.github.io/portfolio, están los casos con el detalle de cada "
         "proceso.",
@@ -602,8 +617,7 @@ CARTAS = {
         "Argentina, Brazil, Chile, Peru, Mexico and Colombia. For New Balance Chile and Sparta I "
         "designed the interface in Figma and built the theme from scratch, from client definition "
         "to production release. I also created the agency&#8217;s base theme to cut markup time "
-        "across the team, led that project with three developers, and coordinated the 42 frontend "
-        "audits the sales team used to back its proposals.",
+        "across the whole team.",
         "I work with no handoff between design and development: the person who defines the "
         "interface is the one who codes it, so every decision is made knowing what is buildable. "
         "I use Claude Code with my own agents, connected to Figma through MCP, for the first "
@@ -611,6 +625,12 @@ CARTAS = {
         "is Relay, a B2B landing page I designed as a challenge for Avature: I tested it in a "
         "working code prototype and, before delivery, four agents I wrote reviewed it against "
         "Nielsen&#8217;s heuristics, WCAG 2.2 AA, UX writing guidelines and the brief.",
+        "Covering both stages does not mean working in isolation. At Improntus I led the base "
+        "theme build with a team of three frontend developers: I defined the scope, split the "
+        "work into sprints, walked each member through the goals and reviewed their deliverables. "
+        "I also coordinated the 42 frontend audits the sales team used to back its proposals, "
+        "distributed across the team. Explaining a design decision to a developer, or a "
+        "technical constraint to a client, is part of the job.",
         "I am an Adobe Certified Expert: Adobe Commerce Front End Developer, and my English is at "
         "B2 level. My portfolio, aguscamps.github.io/portfolio/en, walks through each case and its "
         "process.",
