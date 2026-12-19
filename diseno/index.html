@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Agustín Campos — Diseñador UI/UX</title>
-<meta name="description" content="Diseñador de interfaz con doce años de trayectoria: sistemas de diseño, flujos de e-commerce y fintech, identidad de marca y motion. Diseño en Figma y llevo la interfaz a producción.">
+<title>Agustín Campos | Diseñador UI/UX</title>
+<meta name="description" content="Diseñador UI/UX con doce años de trayectoria: sistemas de diseño, flujos de e-commerce y fintech, accesibilidad y UX writing. Diseño en Figma, pruebo en un prototipo funcional en código y llevo la interfaz a producción.">
 <meta name="author" content="Agustín Campos">
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../fonts/spacegrotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -17,9 +17,76 @@
 <link rel="alternate" hreflang="x-default" href="https://aguscamps.github.io/portfolio/diseno/">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="Agustín Campos — Diseñador UI/UX">
+<meta property="og:title" content="Agustín Campos | Diseñador UI/UX">
 <meta property="og:description" content="Doce años diseñando interfaz. Sistemas de diseño, flujos de pago, identidad y motion.">
 <meta property="og:image" content="../img/og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Agustín Campos",
+  "jobTitle": "Diseñador UI/UX y Frontend Developer",
+  "url": "https://aguscamps.github.io/portfolio/diseno/",
+  "knowsAbout": [
+    "Diseño UI/UX",
+    "Figma",
+    "Sistemas de diseño",
+    "Magento 2",
+    "Adobe Commerce",
+    "HTML",
+    "CSS",
+    "LESS",
+    "JavaScript",
+    "Accesibilidad WCAG 2.2",
+    "UX writing",
+    "Claude Code",
+    "Agentes de IA",
+    "Model Context Protocol (MCP)"
+  ],
+  "hasCredential": {
+    "@type": "EducationalOccupationalCredential",
+    "name": "Adobe Certified Expert: Adobe Commerce Front End Developer"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "AR"
+  },
+  "sameAs": [
+    "https://linkedin.com/in/aguscamps",
+    "https://github.com/aguscamps"
+  ]
+}
+</script>
+<!-- Medición: Google Analytics 4 y Microsoft Clarity, solo en el sitio publicado
+     (las vistas previas locales no ensucian los datos). Arrancan sin cookies; el
+     aviso de js/main.js guarda la decisión y la aplica con consentimiento. -->
+<script>
+  (function () {
+    if (location.hostname !== "aguscamps.github.io") return;
+    var GA = "G-SSYY1VN82E";
+    var si = false;
+    try { si = localStorage.getItem("cookies") === "si"; } catch (e) {}
+    if (GA.indexOf("PENDIENTE") < 0) {
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag("consent", "default", {
+        ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied",
+        analytics_storage: si ? "granted" : "denied"
+      });
+      gtag("js", new Date());
+      gtag("config", GA);
+      var g = document.createElement("script");
+      g.async = true; g.src = "https://www.googletagmanager.com/gtag/js?id=" + GA;
+      document.head.appendChild(g);
+    }
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zvnfddc7xj");
+    window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: si ? "granted" : "denied" });
+  })();
+</script>
 </head>
 <body>
 
@@ -27,7 +94,7 @@
 
 <header class="topbar">
   <div class="wrap topbar__in">
-    <a class="brand" href="#inicio" aria-label="Agustín Campos — volver al inicio">
+    <a class="brand" href="#inicio" aria-label="Agustín Campos, volver al inicio">
       <img src="../img/foto-64.webp" width="64" height="64" alt="">
       <span>Agus&nbsp;Campos</span>
     </a>
@@ -98,11 +165,9 @@
         después. Sistemas de diseño, flujos de compra y de pago, aplicaciones móviles y motion.
       </p>
       <p class="hero__lead">
-        Además soy desarrollador frontend: diseño en Figma y llevo yo mismo la interfaz a
-        producción, en HTML, CSS y LESS sobre Adobe Commerce. Eso cambia las decisiones de diseño
-        —sé qué es implementable, a qué costo y qué se rompe en pantalla chica antes de
-        proponerlo— y elimina el traspaso entre las dos etapas, que es donde se pierde la mitad
-        del detalle.
+        También soy desarrollador frontend: diseño en Figma y llevo la interfaz a producción yo
+        mismo, así que sé qué es implementable antes de proponerlo. Pruebo cada decisión en un prototipo funcional en código, con Claude Code y el MCP de Figma, y cuatro agentes propios revisan
+        heurísticas, accesibilidad, textos y brief. Qué se aplica lo decido yo.
       </p>
       <ul class="hero__facts">
         <li><b>12</b><span>años en diseño digital</span></li>
@@ -119,12 +184,14 @@
       </p>
       </div>
       <dl class="hero__panel">
-        <dt>Especialidad</dt>
-        <dd>Diseño de interfaz de e-commerce sobre Magento&nbsp;2 / Adobe Commerce</dd>
-        <dt>Alcance</dt>
-        <dd>Del sistema de componentes en Figma a la implementación</dd>
-        <dt>Modalidad</dt>
-        <dd>Buenos Aires (UTC−3) · remoto o presencial · jornada completa</dd>
+        <div><dt>Especialidad</dt>
+        <dd>Diseño de interfaz para e-commerce y producto web</dd></div>
+        <div><dt>Alcance</dt>
+        <dd>Del sistema en Figma al sitio en producción, sin traspaso</dd></div>
+        <div><dt>Método</dt>
+        <dd>Relevamiento con el cliente, competencia y referencias; diseño y prueba en un prototipo funcional en código; revisión con agentes propios y la métrica definida desde el inicio</dd></div>
+        <div><dt>Modalidad</dt>
+        <dd>Buenos Aires (UTC−3) · remoto o presencial · jornada completa</dd></div>
       </dl>
     </div>
   </section>
@@ -134,12 +201,12 @@
     <div class="wrap">
       <h2 class="sect__h">Casos</h2>
       <p class="sect__intro">
-        Cinco proyectos donde el diseño resolvió un problema concreto, ordenados del más reciente
-        al más antiguo. En casi todos diseñé la interfaz y después la implementé.
+        Seis proyectos donde el diseño resolvió un problema concreto. En casi todos diseñé la
+        interfaz y después la implementé.
       </p>
 
       <!-- CASO 1 -->
-        <p class="casos__desliza">Deslizá para recorrer los 5 casos</p>
+        <p class="casos__desliza">Deslizá para recorrer los 6 casos</p>
       <div class="casos__pista">
       <article class="case" id="caso-sparta">
         <div class="case__media">
@@ -147,7 +214,7 @@
             <img src="../img/nb-mosaico.webp"
                  srcset="../img/nb-mosaico-800.webp 800w, ../img/nb-mosaico.webp 1600w" sizes="(max-width: 900px) 92vw, 1200px" width="1600" height="1000" loading="lazy"
                  alt="Mosaico del proyecto New Balance Chile. En el centro, el archivo de Figma con el diseño del home junto al del listado de productos, y debajo el home publicado en newbalance.cl. Alrededor, el listado, la ficha de producto y la versión mobile.">
-            <figcaption>New Balance Chile — el diseño en Figma y el sitio en producción.</figcaption>
+            <figcaption>New Balance Chile: el diseño en Figma y el sitio en producción.</figcaption>
           </figure>
           <figure>
             <img src="../img/nb-figma.webp"
@@ -161,13 +228,13 @@
                    srcset="../img/newbalance-home-800.webp 800w, ../img/newbalance-home.webp 1600w" sizes="(max-width: 900px) 92vw, 1200px" width="1600" height="1000" loading="lazy"
                    alt="Home de newbalance.cl, tienda oficial de New Balance en Chile: banner de running y grilla de zapatillas destacadas.">
             </a>
-            <figcaption>newbalance.cl — abrir el sitio</figcaption>
+            <figcaption>newbalance.cl: abrir el sitio</figcaption>
           </figure>
           <figure>
             <img src="../img/sp-mosaico.webp"
                  srcset="../img/sp-mosaico-800.webp 800w, ../img/sp-mosaico.webp 1600w" sizes="(max-width: 900px) 92vw, 1200px" width="1600" height="1000" loading="lazy"
                  alt="Mosaico del proyecto Sparta. En el centro, el archivo de Figma con el catálogo y la landing de zapatillas, y debajo el home publicado en sparta.cl con el carrusel de marcas. Alrededor, una ficha de producto, la versión mobile y los accesos por categoría.">
-            <figcaption>Sparta — diseñé el catálogo y la landing de zapatillas.</figcaption>
+            <figcaption>Sparta: diseñé el catálogo y la landing de zapatillas.</figcaption>
           </figure>
           <figure>
             <img src="../img/sp-figma.webp"
@@ -181,7 +248,7 @@
                    srcset="../img/sparta-home-800.webp 800w, ../img/sparta-home.webp 1600w" sizes="(max-width: 900px) 92vw, 1200px" width="1600" height="1000" loading="lazy"
                    alt="Home de sparta.cl: navegación por deporte, banner de campaña y carrusel con las marcas del catálogo.">
             </a>
-            <figcaption>sparta.cl — abrir el sitio</figcaption>
+            <figcaption>sparta.cl: abrir el sitio</figcaption>
           </figure>
         </div>
         <div class="case__body">
@@ -194,8 +261,7 @@
           <div class="case__detalle">
           <dl class="facts">
             <dt>Contexto</dt>
-            <dd>Sparta opera en Chile el retail deportivo de cinco marcas —Sparta, New Balance,
-              Head, Speedo y Trek—. Cada una tiene su identidad, su público y su calendario
+            <dd>Sparta opera en Chile el retail deportivo de cinco marcas: Sparta, New Balance, Head, Speedo y Trek. Cada una tiene su identidad, su público y su calendario
               comercial, pero todas corren sobre una base técnica compartida.</dd>
 
             <dt>El problema</dt>
@@ -231,8 +297,108 @@
         </div>
       </article>
 
+      <!-- CASO RELAY -->
+      <article class="case case--alt" id="caso-relay">
+        <div class="case__media">
+          <figure>
+            <img src="../img/relay-hero.webp"
+                 srcset="../img/relay-hero-800.webp 800w, ../img/relay-hero.webp 1600w" sizes="(max-width: 900px) 92vw, 1200px" width="1600" height="1000" loading="lazy"
+                 alt="Primera pantalla de la landing de Vendor Management de Relay: el título, el pedido de demo y una tabla de proveedores en la que la IA marca un riesgo.">
+            <figcaption>La primera pantalla responde qué es y para quién, con el producto ya a la vista.</figcaption>
+          </figure>
+          <figure>
+            <img src="../img/relay-figma-guia.webp"
+                 srcset="../img/relay-figma-guia-800.webp 800w, ../img/relay-figma-guia.webp 1100w" sizes="(max-width: 900px) 92vw, 1200px" width="1100" height="970" loading="lazy"
+                 alt="Guía del archivo de Figma: cómo recorrer las pantallas, las notas de diseño, el prototipo, el sistema de diseño y el sitio.">
+            <figcaption>El archivo de Figma abre con una guía para recorrerlo.</figcaption>
+          </figure>
+          <figure>
+            <img src="../img/relay-producto.webp"
+                 srcset="../img/relay-producto-800.webp 800w, ../img/relay-producto.webp 1600w" sizes="(max-width: 900px) 92vw, 1200px" width="1600" height="1316" loading="lazy"
+                 alt="Sección de producto: el dashboard de Relay dentro de una ventana de navegador, con cinco etiquetas conectadas a cada zona de la pantalla.">
+            <figcaption>Los beneficios señalados sobre el producto, no en tarjetas sueltas.</figcaption>
+          </figure>
+          <figure>
+            <img src="../img/relay-formulario.webp"
+                 srcset="../img/relay-formulario-800.webp 800w, ../img/relay-formulario.webp 1600w" sizes="(max-width: 900px) 92vw, 1200px" width="1600" height="1000" loading="lazy"
+                 alt="Formulario de pedido de demo abierto sobre la página: seis campos, uno opcional, con la ayuda de cada uno.">
+            <figcaption>Seis campos, uno opcional, y el porqué de cada uno.</figcaption>
+          </figure>
+          <figure>
+            <img src="../img/relay-figma-formulario.webp"
+                 srcset="../img/relay-figma-formulario-800.webp 800w, ../img/relay-figma-formulario.webp 1600w" sizes="(max-width: 900px) 92vw, 1200px" width="1600" height="1000" loading="lazy"
+                 alt="Componentes del formulario en Figma: los campos de correo, rubro y teléfono en sus estados vacío, con foco, completo, con error y deshabilitado.">
+            <figcaption>En Figma, cada campo como componente con sus seis estados.</figcaption>
+          </figure>
+        </div>
+        <div class="case__body">
+          <p class="case__num" aria-hidden="true">02</p>
+          <p class="case__meta">Avature · Desafío de diseño web · 2026</p>
+          <h3>Cada sección responde la duda que frena la compra</h3>
+          <p class="case__resumen">Una landing B2B ordenada según las preguntas de quien decide,
+            diseñada y probada en un prototipo funcional en código y revisada por cuatro agentes
+            propios antes de entregarla.</p>
+
+          <div class="case__detalle">
+          <dl class="facts">
+            <dt>Contexto</dt>
+            <dd>Relay, una plataforma para empresas, sumaba una solución de gestión de proveedores.
+              El público: Compras y Operaciones de organizaciones de más de mil empleados, que
+              conocen el problema pero no conocen la solución. El objetivo: que pidan una demo.</dd>
+
+            <dt>El problema</dt>
+            <dd>En una compra de este tamaño no decide una sola persona. La página tenía que
+              convencer a quien firma y a quien vive el problema, y responder las dudas de Legales,
+              Finanzas y Sistemas sin sacarlos de la página.</dd>
+
+            <dt>Qué hice</dt>
+            <dd>No hubo investigación con usuarios, así que armé dos <b>proto-personas</b> a partir
+              del relevamiento con marketing: la directora de Compras que decide y el gerente de
+              Operaciones que vive el problema. Ordené la página según las preguntas que se haría
+              cada uno: qué es y si es para mí, si entienden lo que me pasa, si tengo que
+              reemplazar lo que ya uso, cómo es trabajar con esto y si le sirvió a alguien como yo.
+              Las integraciones van antes que el producto porque «¿tengo que cambiar todo?» es la
+              objeción que más frena. Revisé cómo lo resuelve la competencia (SAP Ariba, Coupa,
+              Ivalua y JAGGAER). El formulario pide seis datos, uno opcional; descarté país, cargo y
+              mensaje libre. El selector de idioma va sin banderas, porque una bandera es un país y
+              no un idioma.</dd>
+
+            <dt>Cómo se mide</dt>
+            <dd>La métrica principal es la cantidad de pedidos de demo. Además propuse medir la tasa
+              de envío del formulario, en qué campo se abandona y mapas de scroll y de clics, y dejé
+              cinco hipótesis para validar con usuarios.</dd>
+
+            <dt>La revisión</dt>
+            <dd>Escribí en <b>Claude Code</b> cuatro agentes revisores, cada uno con su base de
+              criterios del W3C y de Nielsen Norman Group: heurísticas, accesibilidad WCAG 2.2 AA,
+              UX writing y cumplimiento del brief. Solo informan. Corregí lo que encontraron, entre
+              otras cosas una contradicción entre el hero y la sección de integraciones y el foco
+              que no volvía al botón al cerrar el formulario, y descarté lo que contradecía el
+              brief.</dd>
+
+            <dt>Resultado</dt>
+            <dd>Se entregó el sitio publicado, el archivo de Figma con el sistema de diseño, los
+              componentes con sus estados y el prototipo, y las notas del proceso.</dd>
+          </dl>
+
+          <p class="case__links">
+            <a href="https://aguscamps.github.io/relay/" target="_blank" rel="noopener">El sitio</a>
+            <a href="https://www.figma.com/design/WsGrGoZcHLum76T56Tlj6U/Relay---Agustin-Campos" target="_blank" rel="noopener">El archivo de Figma</a>
+          </p>
+          </div>
+
+          <ul class="tags">
+            <li>Arquitectura de contenido</li><li>Proto-personas</li><li>UX writing</li>
+            <li>Heurísticas de Nielsen</li><li>WCAG 2.2 AA</li><li>Figma</li><li>Claude Code</li>
+          </ul>
+          <p class="case__acciones">
+            <button class="case__abrir" type="button">Ver el caso completo</button>
+          </p>
+        </div>
+      </article>
+
       <!-- CASO 2 -->
-      <article class="case case--alt" id="caso-supercarnes">
+      <article class="case" id="caso-supercarnes">
         <div class="case__media">
           <figure>
             <img src="../img/sc-mosaico.webp"
@@ -262,7 +428,7 @@
           </figure>
         </div>
         <div class="case__body">
-          <p class="case__num" aria-hidden="true">02</p>
+          <p class="case__num" aria-hidden="true">03</p>
           <p class="case__meta">Improntus · Cliente Super Carnes, Panamá</p>
           <h3>Quick shop por peso o por unidad</h3>
           <p class="case__resumen">Mucha información en muy poco espacio: la tarjeta de producto del listado muestra el precio en las dos unidades, la equivalencia entre ellas, el selector, la cantidad y el total, sin romper la lectura de la grilla.</p>
@@ -297,17 +463,17 @@
       </article>
 
       <!-- CASO 3 -->
-      <article class="case" id="caso-pagotic">
+      <article class="case case--alt" id="caso-pagotic">
         <div class="case__media">
           <figure>
             <video src="../video/pagotic-rebrand.mp4" width="1280" height="720"
                    controls muted loop playsinline preload="metadata"></video>
-            <figcaption>Pago TIC — transición de PayperTIC y +Simple a Pago TIC, hecha con After
+            <figcaption>Pago TIC: transición de PayperTIC y +Simple a Pago TIC, hecha con After
               Effects</figcaption>
           </figure>
         </div>
         <div class="case__body">
-          <p class="case__num" aria-hidden="true">03</p>
+          <p class="case__num" aria-hidden="true">04</p>
           <p class="case__meta">Pago TIC · Fintech de medios de pago · 2020–2021</p>
           <h3>El sistema de diseño de una fintech</h3>
           <p class="case__resumen">El sistema de diseño de la empresa y todo lo que se apoyó en él: checkout, backoffice, landings, mailings y las piezas de la campaña del cambio de nombre.</p>
@@ -351,7 +517,7 @@
       </article>
 
       <!-- CASO 4 -->
-      <article class="case case--alt" id="caso-unicef">
+      <article class="case" id="caso-unicef">
         <div class="case__media">
           <figure>
             <img src="../img/unicef-mosaico.webp"
@@ -379,7 +545,7 @@
           </figure>
         </div>
         <div class="case__body">
-          <p class="case__num" aria-hidden="true">04</p>
+          <p class="case__num" aria-hidden="true">05</p>
           <p class="case__meta">Inmental Interactive · UNICEF · 2016–2020</p>
           <h3>Donar desde el celular, sin fricción</h3>
           <p class="case__resumen">Un flujo de donación mobile first de pocos pasos, con montos preestablecidos y la donación recurrente ofrecida dentro del mismo paso, no después.</p>
@@ -423,29 +589,29 @@
       </article>
 
       <!-- CASO 5 -->
-      <article class="case" id="caso-multishan">
+      <article class="case case--alt" id="caso-multishan">
         <div class="case__media case__media--mosaico">
           <figure>
             <img src="../img/multishan-lobby.webp"
                  srcset="../img/multishan-lobby-800.webp 800w, ../img/multishan-lobby.webp 1600w" sizes="(max-width: 900px) 92vw, 640px" width="1600" height="1000" loading="lazy"
                  alt="Lobby de la feria virtual con los accesos señalizados sobre el espacio: exhibición, actividades, auditorio, agenda, networking e información.">
-            <figcaption>Multishan — lobby, con los accesos a cada sector</figcaption>
+            <figcaption>Multishan: lobby, con los accesos a cada sector</figcaption>
           </figure>
           <figure>
             <img src="../img/multishan-pabellon.webp"
                  srcset="../img/multishan-pabellon-800.webp 800w, ../img/multishan-pabellon.webp 1600w" sizes="(max-width: 900px) 92vw, 640px" width="1600" height="1000" loading="lazy"
                  alt="Pabellón de la feria virtual: un pasillo con los stands de las marcas montados a ambos lados, bajo un techo de estructura metálica.">
-            <figcaption>Multishan — pabellón de exposición</figcaption>
+            <figcaption>Multishan: pabellón de exposición</figcaption>
           </figure>
           <figure>
             <img src="../img/multishan-stand.webp"
                  srcset="../img/multishan-stand-800.webp 800w, ../img/multishan-stand.webp 1600w" sizes="(max-width: 900px) 92vw, 640px" width="1600" height="1000" loading="lazy"
                  alt="Stand virtual de una marca de motores: los productos sobre tarimas y puntos de información y de vista 360 repartidos por el espacio.">
-            <figcaption>Multishan — stand de marca, con los puntos interactivos</figcaption>
+            <figcaption>Multishan: stand de marca, con los puntos interactivos</figcaption>
           </figure>
         </div>
         <div class="case__body">
-          <p class="case__num" aria-hidden="true">05</p>
+          <p class="case__num" aria-hidden="true">06</p>
           <p class="case__meta">Inmental Interactive · Multishan, España · 2020</p>
           <h3>Una feria de exposiciones sin feria</h3>
           <p class="case__resumen">Salas recorribles con navegación espacial en lugar de menú, para conservar la lógica de caminar una feria que, en plena pandemia de COVID, ya no se podía visitar.</p>
@@ -488,7 +654,7 @@
       <div class="otros">
         <h3>Otros trabajos</h3>
         <p class="otros__intro">
-          Doce años dan para más de cuatro proyectos. Esta es una selección del resto: identidad,
+          Doce años dan para más de seis proyectos. Esta es una selección del resto: identidad,
           gráfica, aplicaciones y 3D.
         </p>
         <p class="otros__desliza">Deslizá para ver las siete piezas</p>
@@ -512,7 +678,7 @@
                  srcset="../img/otros-herradura-600.webp 600w, ../img/otros-herradura.webp 900w" sizes="(max-width: 720px) 78vw, (max-width: 900px) 44vw, 320px" width="900" height="900" loading="lazy"
                    alt="Logotipo ilustrado de La Herradura: un panadero con gorro y una herradura con espigas de trigo.">
               <figcaption>
-                <b>La Herradura — identidad</b>
+                <b>La Herradura: identidad</b>
                 Logotipo ilustrado y manual de marca. Uno de los trabajos de identidad de la
                 etapa de diseño gráfico.
               </figcaption>
@@ -537,7 +703,7 @@
                  srcset="../img/otros-chevrolet-600.webp 600w, ../img/otros-chevrolet.webp 900w" sizes="(max-width: 720px) 78vw, (max-width: 900px) 44vw, 320px" width="900" height="900" loading="lazy"
                    alt="Dos avisos de la campaña Servicio 10K de Chevrolet, con promociones de mantenimiento y neumáticos.">
               <figcaption>
-                <b>Chevrolet — Servicio 10K</b>
+                <b>Chevrolet: Servicio 10K</b>
                 Campaña de posventa para la red de talleres oficiales: avisos de promoción para
                 vía pública y punto de venta.
               </figcaption>
@@ -599,8 +765,8 @@
       <div class="cols4">
         <div>
           <h3>Traduzco el pedido, no lo transcribo</h3>
-          <p>Participo de las reuniones con el cliente y convierto lo que pide —que muchas veces
-            llega vago o contradictorio— en algo concreto y acotado. Esa traducción es la mitad del
+          <p>Participo de las reuniones con el cliente y convierto lo que pide, que muchas veces
+            llega vago o contradictorio, en algo concreto y acotado. Esa traducción es la mitad del
             trabajo de diseño y suele hacerse mal o no hacerse.</p>
         </div>
         <div>
@@ -617,10 +783,11 @@
             varias marcas sin rediseñar pantalla por pantalla.</p>
         </div>
         <div>
-          <h3>Reviso en el dispositivo, no en la maqueta</h3>
-          <p>Una interfaz falla en el breakpoint intermedio, con el nombre de producto más largo
-            que en el mockup, en el navegador viejo. Eso pruebo antes de dar algo por terminado, en
-            pantalla real y no achicando una ventana.</p>
+          <h3>Reviso con ojos que no son los míos</h3>
+          <p>Antes de entregar, cuatro agentes que escribí en Claude Code revisan el diseño contra las
+            heurísticas de Nielsen, WCAG 2.2 AA, las pautas de UX writing y el brief. Solo
+            informan: cada hallazgo lo evalúo yo. Y lo pruebo en el dispositivo, no achicando una
+            ventana.</p>
         </div>
       </div>
     </div>
@@ -633,7 +800,8 @@
       <dl class="stack">
         <dt>Interfaz</dt>
         <dd>Figma · UI/UX · sistemas de diseño y UI kits · guías de estilo · prototipado ·
-          diseño responsive · accesibilidad</dd>
+          diseño responsive · accesibilidad (WCAG 2.2 AA) · heurísticas de Nielsen ·
+          UX writing · proto-personas</dd>
 
         <dt>Gráfica</dt>
         <dd>Identidad de marca · manuales · diseño editorial · piezas para impresión y punto de
@@ -644,12 +812,17 @@
           stands, exhibidores y objetos para impresión</dd>
 
         <dt>Implementación</dt>
-        <dd>HTML5 · CSS3 · LESS · maquetado responsive · Magento 2 / Adobe Commerce ·
-          Claude Code (agentes y skills propios para traducir Figma a código)</dd>
+        <dd>HTML5 · CSS3 · LESS · maquetado responsive · Magento 2 / Adobe Commerce</dd>
+
+        <dt>IA aplicada</dt>
+        <dd>Claude Code · agentes de IA propios que revisan heurísticas, accesibilidad y UX writing ·
+          skills · MCP (Model Context Protocol) de Figma</dd>
+
+        <dt>Estudiando</dt>
+        <dd>React</dd>
 
         <dt>Idiomas</dt>
-        <dd>Español nativo · Inglés B2, intermedio alto: conversación, documentación técnica y
-          comunicación escrita</dd>
+        <dd>Español nativo · Inglés B2, intermedio alto: oral y escrito, incluida la documentación técnica</dd>
       </dl>
     </div>
   </section>
@@ -690,9 +863,9 @@
       <div class="formacion">
         <h3>Formación</h3>
         <ul>
-          <li><b>Lic. en Diseño Gráfico y Comunicación Visual</b> — UCES, 2009–2014</li>
-          <li><b>Diseño UX/UI</b> — Coderhouse, 2021 · distinción Top 10 Performers</li>
-          <li><b>Adobe Certified Expert — Adobe Commerce Front End Developer</b> — Adobe,
+          <li><b>Lic. en Diseño Gráfico y Comunicación Visual</b> · UCES, 2009–2014</li>
+          <li><b>Diseño UX/UI</b> · Coderhouse, 2021 · distinción Top 10 Performers</li>
+          <li><b>Adobe Certified Expert: Adobe Commerce Front End Developer</b> · Adobe,
             revalidada en enero de 2026
             <a href="https://certification.adobe.com/credential/verify/62203fce-1300-43aa-aa28-fe6fe5e96310" target="_blank" rel="noopener">verificar</a></li>
         </ul>
@@ -770,11 +943,5 @@
 
 <script src="../js/main.js" defer></script>
 
-<!-- Analítica sin cookies. Para activarla: crear la cuenta gratuita en https://www.goatcounter.com,
-     reemplazar TU-CODIGO por el código del sitio y descomentar. No usa cookies, así que no
-     requiere banner de consentimiento.
-<script data-goatcounter="https://TU-CODIGO.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
--->
 </body>
 </html>

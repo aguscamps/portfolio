@@ -852,6 +852,24 @@ a:hover { color: var(--accent); }
   margin: 0 0 .85rem; font-size: .875rem; line-height: 1.45; color: #cfe6ec;
 }
 .hero__panel dd:last-child { margin-bottom: 0; }
+.hero__panel > div + div { margin-top: .85rem; }
+.hero__panel > div dd { margin-bottom: 0; }
+
+/* Por debajo de 900 px el hero es de una columna y el panel, de 21rem, dejaba
+   medio ancho vacío. Ahí pasa a ocupar el ancho: dos datos por fila y el
+   tercero abajo, a lo ancho. En celular vuelve a uno debajo del otro. */
+@media (max-width: 900px) {
+  .hero__panel {
+    max-width: none;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem 1.75rem; padding: 1.1rem 1.25rem;
+  }
+  .hero__panel > div + div { margin-top: 0; }
+  .hero__panel > div:nth-child(odd):last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 560px) {
+  .hero__panel { grid-template-columns: 1fr; gap: .85rem; }
+}
 
 /* ── Panel del caso (modal) ─────────────────────────────── */
 .modal {
@@ -949,9 +967,13 @@ a:hover { color: var(--accent); }
 .modal__cuerpo .case__media > figure {
   flex: 0 0 100%; scroll-snap-align: center; height: auto; margin: 0;
 }
+/* Todas las piezas del carrusel ocupan el mismo marco 16:10: si cada una
+   tuviera su alto, el carrusel toma el de la más alta y debajo de las bajas
+   queda un hueco grande entre el epígrafe y los puntos. */
 .modal__cuerpo .case__media img,
 .modal__cuerpo .case__media video {
-  width: 100%; height: auto; max-height: 64vh; object-fit: contain;
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 10;
+  max-height: 64vh; object-fit: contain;
   border-radius: var(--r); border: 1px solid var(--line); background: var(--bg-soft);
 }
 .modal__cuerpo .case__media video { background: #000; }
@@ -1134,24 +1156,26 @@ a:hover { color: var(--accent); }
   }
   .casos__pista::-webkit-scrollbar { display: none; }
 
-  /* Todas las tarjetas miden lo mismo y entran en una pantalla.
-     La tarjeta es un adelanto: el texto completo vive en el panel. */
+  /* La tarjeta crece con su imagen y todas quedan del alto de la más alta
+     (el carril es flex y estira). La imagen va a todo el ancho del panel, en
+     16:10 para todas (las capturas ya están en esa proporción): antes el panel tenía 13rem fijos y la imagen
+     quedaba chica o se salía y tapaba el texto. */
   .casos__pista > .case {
     flex: 0 0 86%; scroll-snap-align: start;
     margin-bottom: 0;
-    height: min(78vh, 620px);
     display: flex; flex-direction: column;
   }
-
-  /* Misma altura de imagen en todas las que tienen material */
   .casos__pista > .case > .case__media {
-    flex: 0 0 13rem; height: 13rem;
-    padding: 1rem; border-right: 0; border-bottom: 1px solid var(--line);
+    flex: none; display: block;
+    padding: .75rem; border-right: 0; border-bottom: 1px solid var(--line);
   }
   .casos__pista > .case > .case__media img,
   .casos__pista > .case > .case__media video {
-    max-height: 100%; height: 100%; width: 100%; object-fit: contain;
+    display: block; width: 100%; height: auto; max-height: none;
+    aspect-ratio: 16 / 10; object-fit: cover; object-position: top center;
   }
+  /* El video no se recorta: si no es 16:10, va con bandas */
+  .casos__pista > .case > .case__media video { object-fit: contain; }
 
   .casos__pista > .case > .case__body {
     flex: 1 1 auto; min-height: 0; overflow: hidden;
@@ -1185,3 +1209,48 @@ a:hover { color: var(--accent); }
 
 /* La franja de marcas ya no interrumpe la tanda de casos */
 .marcas { margin-top: clamp(1.5rem, 3vw, 2.25rem); }
+
+/* ── Aviso de cookies ─────────────────────────────────────
+   Convención: tarjeta chica abajo a la izquierda en escritorio, lejos de
+   las burbujas de la derecha; en celular, franja abajo a todo el ancho que
+   corre las burbujas hacia arriba mientras está visible. Aceptar y Rechazar
+   tienen el mismo peso visual. */
+.aviso {
+  position: fixed; left: clamp(1rem, 3vw, 2rem); bottom: clamp(1rem, 3vw, 2rem); z-index: 70;
+  width: min(23rem, calc(100% - 2rem));
+  padding: 1rem 1.1rem;
+  border: 1px solid color-mix(in srgb, var(--ink) 14%, transparent);
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,.22);
+  color: var(--ink);
+}
+.aviso__txt { margin: 0 0 .85rem; font-size: .875rem; line-height: 1.5; }
+.aviso__acciones { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin: 0; }
+.aviso__btn {
+  font: inherit; font-size: .875rem; font-weight: 600;
+  padding: .6rem .9rem; border-radius: 999px; cursor: pointer;
+  border: 1px solid color-mix(in srgb, var(--ink) 22%, transparent);
+  background: transparent; color: var(--ink);
+  transition: background .15s, border-color .15s;
+}
+.aviso__btn:hover { background: var(--bg-soft); border-color: color-mix(in srgb, var(--ink) 40%, transparent); }
+.aviso__btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+@media (max-width: 720px) {
+  .aviso {
+    left: 0; right: 0; bottom: 0; width: auto;
+    border-radius: 14px 14px 0 0; border-bottom: 0;
+    padding: 1rem 1.1rem calc(1rem + env(safe-area-inset-bottom));
+  }
+  /* Las burbujas suben mientras el aviso está abierto, para no quedar tapadas */
+  .con-aviso .burbujas { bottom: calc(var(--aviso-alto, 0px) + 1rem); transition: bottom .2s; }
+}
+
+.foot__cookies {
+  font: inherit; font-size: .8125rem; color: var(--ink-2);
+  background: none; border: 0; padding: 0; cursor: pointer;
+  text-decoration: underline; text-underline-offset: 3px;
+}
+.foot__cookies:hover { color: var(--ink); }

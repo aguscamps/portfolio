@@ -361,6 +361,87 @@
     el.appendChild(a);
   });
 
+  /* Aviso de cookies ---------------------------------------------------
+     Analytics y Clarity arrancan sin cookies (ver el <head>). Este aviso pide
+     permiso, guarda la decisión y la aplica. Aceptar y Rechazar pesan lo
+     mismo a propósito: nada empuja a aceptar. Desde el pie se puede cambiar. */
+  var en = (document.documentElement.lang || '').indexOf('en') === 0;
+  var txt = en ? {
+    region: 'Cookie notice',
+    texto: 'I use cookies to see how people move through this portfolio, with Google Analytics and Microsoft Clarity. Is that OK?',
+    si: 'Accept', no: 'Decline', pref: 'Cookie preferences'
+  } : {
+    region: 'Aviso de cookies',
+    texto: 'Uso cookies para ver cómo se recorre este portfolio, con Google Analytics y Microsoft Clarity. ¿Me dejás?',
+    si: 'Aceptar', no: 'Rechazar', pref: 'Preferencias de cookies'
+  };
+
+  function leerDecision() {
+    try { return localStorage.getItem('cookies'); } catch (e) { return null; }
+  }
+  function aplicar(si) {
+    try { localStorage.setItem('cookies', si ? 'si' : 'no'); } catch (e) {}
+    if (typeof window.gtag === 'function') {
+      window.gtag('consent', 'update', { analytics_storage: si ? 'granted' : 'denied' });
+    }
+    if (typeof window.clarity === 'function') {
+      window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: si ? 'granted' : 'denied' });
+    }
+  }
+
+  var aviso = null;
+  function cerrarAviso() {
+    if (!aviso) return;
+    aviso.remove();
+    aviso = null;
+    document.documentElement.classList.remove('con-aviso');
+    document.documentElement.style.removeProperty('--aviso-alto');
+  }
+  function medirAviso() {
+    if (aviso) document.documentElement.style.setProperty('--aviso-alto', aviso.offsetHeight + 'px');
+  }
+  function mostrarAviso() {
+    if (aviso) return;
+    aviso = document.createElement('section');
+    aviso.className = 'aviso';
+    aviso.setAttribute('aria-label', txt.region);
+    aviso.innerHTML =
+      '<p class="aviso__txt"></p>' +
+      '<p class="aviso__acciones">' +
+        '<button type="button" class="aviso__btn" data-si="1"></button>' +
+        '<button type="button" class="aviso__btn" data-si="0"></button>' +
+      '</p>';
+    aviso.querySelector('.aviso__txt').textContent = txt.texto;
+    aviso.querySelector('[data-si="1"]').textContent = txt.si;
+    aviso.querySelector('[data-si="0"]').textContent = txt.no;
+    aviso.addEventListener('click', function (e) {
+      var b = e.target.closest('.aviso__btn');
+      if (!b) return;
+      aplicar(b.dataset.si === '1');
+      cerrarAviso();
+    });
+    document.body.appendChild(aviso);
+    document.documentElement.classList.add('con-aviso');
+    medirAviso();
+  }
+  window.addEventListener('resize', medirAviso);
+
+  if (!leerDecision()) mostrarAviso();
+
+  var pie = document.querySelector('.foot__in');
+  if (pie) {
+    var pref = document.createElement('button');
+    pref.type = 'button';
+    pref.className = 'foot__cookies';
+    pref.textContent = txt.pref;
+    pref.addEventListener('click', function () {
+      mostrarAviso();
+      var primero = aviso && aviso.querySelector('.aviso__btn');
+      if (primero) primero.focus();
+    });
+    pie.appendChild(pref);
+  }
+
   /* Año del footer ----------------------------------------------------- */
   var anio = document.getElementById('anio');
   if (anio) anio.textContent = new Date().getFullYear();

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Agustín Campos — UI/UX Designer</title>
-<meta name="description" content="Interface designer with twelve years of experience: design systems, e-commerce and fintech flows, brand identity and motion. I design in Figma and take the interface to production myself.">
+<title>Agustín Campos | UI/UX Designer</title>
+<meta name="description" content="UI/UX designer with twelve years of experience: design systems, e-commerce and fintech flows, accessibility and UX writing. I design in Figma, test in a working code prototype and take the interface to production myself.">
 <meta name="author" content="Agustín Campos">
 <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../../fonts/spacegrotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -17,9 +17,76 @@
 <link rel="alternate" hreflang="x-default" href="https://aguscamps.github.io/portfolio/diseno/">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="Agustín Campos — UI/UX Designer">
+<meta property="og:title" content="Agustín Campos | UI/UX Designer">
 <meta property="og:description" content="Twelve years designing interfaces. Design systems, payment flows, identity and motion.">
 <meta property="og:image" content="../../img/og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Agustín Campos",
+  "jobTitle": "UI/UX Designer and Frontend Developer",
+  "url": "https://aguscamps.github.io/portfolio/en/diseno/",
+  "knowsAbout": [
+    "UI/UX design",
+    "Figma",
+    "Design systems",
+    "Magento 2",
+    "Adobe Commerce",
+    "HTML",
+    "CSS",
+    "LESS",
+    "JavaScript",
+    "WCAG 2.2 accessibility",
+    "UX writing",
+    "Claude Code",
+    "AI agents",
+    "Model Context Protocol (MCP)"
+  ],
+  "hasCredential": {
+    "@type": "EducationalOccupationalCredential",
+    "name": "Adobe Certified Expert: Adobe Commerce Front End Developer"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "AR"
+  },
+  "sameAs": [
+    "https://linkedin.com/in/aguscamps",
+    "https://github.com/aguscamps"
+  ]
+}
+</script>
+<!-- Medición: Google Analytics 4 y Microsoft Clarity, solo en el sitio publicado
+     (las vistas previas locales no ensucian los datos). Arrancan sin cookies; el
+     aviso de js/main.js guarda la decisión y la aplica con consentimiento. -->
+<script>
+  (function () {
+    if (location.hostname !== "aguscamps.github.io") return;
+    var GA = "G-SSYY1VN82E";
+    var si = false;
+    try { si = localStorage.getItem("cookies") === "si"; } catch (e) {}
+    if (GA.indexOf("PENDIENTE") < 0) {
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag("consent", "default", {
+        ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied",
+        analytics_storage: si ? "granted" : "denied"
+      });
+      gtag("js", new Date());
+      gtag("config", GA);
+      var g = document.createElement("script");
+      g.async = true; g.src = "https://www.googletagmanager.com/gtag/js?id=" + GA;
+      document.head.appendChild(g);
+    }
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zvnfddc7xj");
+    window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: si ? "granted" : "denied" });
+  })();
+</script>
 </head>
 <body>
 
@@ -27,7 +94,7 @@
 
 <header class="topbar">
   <div class="wrap topbar__in">
-    <a class="brand" href="#home" aria-label="Agustín Campos — back to top">
+    <a class="brand" href="#home" aria-label="Agustín Campos, back to top">
       <img src="../../img/foto-64.webp" width="64" height="64" alt="">
       <span>Agus&nbsp;Campos</span>
     </a>
@@ -53,7 +120,7 @@
         <li><a href="#contact"><i aria-hidden="true">05</i>Contact</a></li>
       </ul>
       <nav class="perfilsw" aria-label="Choose profile">
-        <a href="../index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg><span class="perfilsw__t">Front-End</span></a>
+        <a href="../index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg><span class="perfilsw__t">Frontend</span></a>
         <span aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3zM18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5zM2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg><span class="perfilsw__t">UX/UI Design</span></span>
       </nav>
       <div class="nav__pie">
@@ -99,10 +166,8 @@
       </p>
       <p class="hero__lead">
         I am also a frontend developer: I design in Figma and take the interface to production
-        myself, in HTML, CSS and LESS on Adobe Commerce. That changes the design decisions — I
-        know what is buildable, at what cost and what breaks on a small screen before proposing
-        it — and it removes the handoff between the two stages, which is where half the detail
-        gets lost.
+        myself, so I know what is buildable before I propose it. I test each decision in a working code prototype, with Claude Code and the Figma MCP, and four agents of my own review heuristics,
+        accessibility, copy and the brief. What gets applied is my call.
       </p>
       <ul class="hero__facts">
         <li><b>12</b><span>years in digital design</span></li>
@@ -119,12 +184,14 @@
       </p>
       </div>
       <dl class="hero__panel">
-        <dt>Focus</dt>
-        <dd>E-commerce interface design on Magento&nbsp;2 / Adobe Commerce</dd>
-        <dt>Scope</dt>
-        <dd>From the component system in Figma through to implementation</dd>
-        <dt>Availability</dt>
-        <dd>Buenos Aires (UTC−3) · remote or on-site · full-time</dd>
+        <div><dt>Focus</dt>
+        <dd>Interface design for e-commerce and web products</dd></div>
+        <div><dt>Scope</dt>
+        <dd>From the system in Figma to the live site, with no handoff</dd></div>
+        <div><dt>Method</dt>
+        <dd>Discovery with the client, competitors and references; design and testing in a working code prototype; review with my own agents, and the metric defined from the start</dd></div>
+        <div><dt>Work setup</dt>
+        <dd>Buenos Aires (UTC−3) · remote or on-site · full-time</dd></div>
       </dl>
     </div>
   </section>
@@ -134,12 +201,12 @@
     <div class="wrap">
       <h2 class="sect__h">Cases</h2>
       <p class="sect__intro">
-        Five projects where design solved a concrete problem, ordered from most recent to oldest.
-        In almost all of them I designed the interface and then built it.
+        Six projects where design solved a concrete problem. In almost all of them I designed the
+        interface and then built it.
       </p>
 
       <!-- CASE 1 -->
-        <p class="casos__desliza">Swipe through the 4 projects</p>
+        <p class="casos__desliza">Swipe through the 6 projects</p>
       <div class="casos__pista">
       <article class="case" id="case-sparta">
         <div class="case__media">
@@ -147,7 +214,7 @@
             <img src="../../img/nb-mosaico.webp"
                  srcset="../../img/nb-mosaico-800.webp 800w, ../../img/nb-mosaico.webp 1600w" sizes="(max-width: 900px) 92vw, 1200px" width="1600" height="1000" loading="lazy"
                  alt="Mosaic of the New Balance Chile project. At the centre, the Figma file with the home design next to the product listing, and below it the home page published at newbalance.cl. Around them, the listing, the product page and the mobile version.">
-            <figcaption>New Balance Chile — the Figma design and the live site.</figcaption>
+            <figcaption>New Balance Chile: the Figma design and the live site.</figcaption>
           </figure>
           <figure>
             <img src="../../img/nb-figma.webp"
@@ -161,13 +228,13 @@
                    srcset="../../img/newbalance-home-800.webp 800w, ../../img/newbalance-home.webp 1600w" sizes="(max-width: 900px) 92vw, 1200px" width="1600" height="1000" loading="lazy"
                    alt="Home page of newbalance.cl, the official New Balance store in Chile: running banner and a grid of featured trainers.">
             </a>
-            <figcaption>newbalance.cl — open the site</figcaption>
+            <figcaption>newbalance.cl: open the site</figcaption>
           </figure>
           <figure>
             <img src="../../img/sp-mosaico.webp"
                  srcset="../../img/sp-mosaico-800.webp 800w, ../../img/sp-mosaico.webp 1600w" sizes="(max-width: 900px) 92vw, 1200px" width="1600" height="1000" loading="lazy"
                  alt="Mosaic of the Sparta project. At the centre, the Figma file with the catalogue and trainers landing, and below it the home page published at sparta.cl with its brand carousel. Around them, a product page, the mobile version and the category entry points.">
-            <figcaption>Sparta — I designed the catalogue and the trainers landing.</figcaption>
+            <figcaption>Sparta: I designed the catalogue and the trainers landing.</figcaption>
           </figure>
           <figure>
             <img src="../../img/sp-figma.webp"
@@ -181,7 +248,7 @@
                    srcset="../../img/sparta-home-800.webp 800w, ../../img/sparta-home.webp 1600w" sizes="(max-width: 900px) 92vw, 1200px" width="1600" height="1000" loading="lazy"
                    alt="sparta.cl home page: navigation by sport, a campaign banner and a carousel of catalogue brands.">
             </a>
-            <figcaption>sparta.cl — open the site</figcaption>
+            <figcaption>sparta.cl: open the site</figcaption>
           </figure>
         </div>
         <div class="case__body">
@@ -194,8 +261,7 @@
           <div class="case__detalle">
           <dl class="facts">
             <dt>Context</dt>
-            <dd>Sparta runs the sports retail operation of five brands in Chile — Sparta, New
-              Balance, Head, Speedo and Trek. Each has its own identity, audience and commercial
+            <dd>Sparta runs the sports retail operation of five brands in Chile: Sparta, New Balance, Head, Speedo and Trek. Each has its own identity, audience and commercial
               calendar, but all of them run on a shared technical base.</dd>
 
             <dt>The problem</dt>
@@ -231,8 +297,85 @@
         </div>
       </article>
 
+      <!-- CASE RELAY -->
+      <article class="case case--alt" id="case-relay">
+        <div class="case__media">
+          <figure>
+            <img src="../img/relay-hero.webp"
+                 srcset="../img/relay-hero-800.webp 800w, ../img/relay-hero.webp 1600w" sizes="(max-width: 900px) 92vw, 1200px" width="1600" height="1000" loading="lazy"
+                 alt="First screen of the Relay Vendor Management landing page: the headline, the demo request and a vendor table where the AI flags a risk.">
+            <figcaption>The first screen answers what it is and who it is for, with the product already in view.</figcaption>
+          </figure>
+          <figure>
+            <img src="../img/relay-figma-guia.webp"
+                 srcset="../img/relay-figma-guia-800.webp 800w, ../img/relay-figma-guia.webp 1100w" sizes="(max-width: 900px) 92vw, 1200px" width="1100" height="970" loading="lazy"
+                 alt="Guide to the Figma file: how to walk through the screens, the design notes, the prototype, the design system and the site.">
+            <figcaption>The Figma file opens with a guide to walk through it.</figcaption>
+          </figure>
+          <figure>
+            <img src="../img/relay-producto.webp"
+                 srcset="../img/relay-producto-800.webp 800w, ../img/relay-producto.webp 1600w" sizes="(max-width: 900px) 92vw, 1200px" width="1600" height="1316" loading="lazy"
+                 alt="Product section: the Relay dashboard inside a browser window, with five labels pointing to each area of the screen.">
+            <figcaption>The benefits pointed out on the product itself, not in separate cards.</figcaption>
+          </figure>
+          <figure>
+            <img src="../img/relay-formulario.webp"
+                 srcset="../img/relay-formulario-800.webp 800w, ../img/relay-formulario.webp 1600w" sizes="(max-width: 900px) 92vw, 1200px" width="1600" height="1000" loading="lazy"
+                 alt="Demo request form open over the page: six fields, one optional, each with its hint.">
+            <figcaption>Six fields, one optional, and the reason for each one.</figcaption>
+          </figure>
+          <figure>
+            <img src="../img/relay-figma-formulario.webp"
+                 srcset="../img/relay-figma-formulario-800.webp 800w, ../img/relay-figma-formulario.webp 1600w" sizes="(max-width: 900px) 92vw, 1200px" width="1600" height="1000" loading="lazy"
+                 alt="Form components in Figma: the email, industry and phone fields in their empty, focused, filled, error and disabled states.">
+            <figcaption>In Figma, each field as a component with its six states.</figcaption>
+          </figure>
+        </div>
+        <div class="case__body">
+          <p class="case__num" aria-hidden="true">02</p>
+          <p class="case__meta">Avature · Web design challenge · 2026</p>
+          <h3>Each section answers the doubt that stalls the purchase</h3>
+          <p class="case__resumen">A B2B landing page ordered by the questions of the people who decide, designed and tested in a working code prototype and reviewed by four agents of my own before delivery.</p>
+
+          <div class="case__detalle">
+          <dl class="facts">
+            <dt>Context</dt>
+            <dd>Relay, a business platform, was adding a vendor management solution. The audience: Procurement and Operations at organisations with more than a thousand employees, who know the problem but not the solution. The goal: getting them to request a demo.</dd>
+
+            <dt>The problem</dt>
+            <dd>A purchase this size is never one person&#8217;s call. The page had to convince both the person who signs and the person who lives the problem, and answer the questions of Legal, Finance and IT without sending them elsewhere.</dd>
+
+            <dt>What I did</dt>
+            <dd>There was no user research, so I built two <b>proto-personas</b> from the discovery session with marketing: the Head of Procurement who decides and the Operations Manager who lives the problem. I ordered the page by the questions each of them would ask: what is this and is it for me, do they understand my problem, do I have to replace what I already use, what is it like to work with, and did it work for someone like me. Integrations come before the product because &#8220;do I have to change everything?&#8221; is the objection that stalls the most. I looked at how competitors handle it (SAP Ariba, Coupa, Ivalua and JAGGAER). The form asks for six fields, one optional; I dropped country, job title and free-text message. The language selector has no flags, because a flag stands for a country, not a language.</dd>
+
+            <dt>How it is measured</dt>
+            <dd>The main metric is the number of demo requests. I also proposed measuring the form completion rate, the field where people drop off, and scroll and click maps, and left five hypotheses to validate with users.</dd>
+
+            <dt>The review</dt>
+            <dd>I wrote four reviewer agents in <b>Claude Code</b>, each with its own criteria drawn from the W3C and Nielsen Norman Group: heuristics, WCAG 2.2 AA accessibility, UX writing and compliance with the brief. They only report. I fixed what they found, including a contradiction between the hero and the integrations section and focus that did not return to the button when the form closed, and dropped what contradicted the brief.</dd>
+
+            <dt>Outcome</dt>
+            <dd>The delivery was the live site, the Figma file with the design system, the components with their states and the prototype, and the process notes.</dd>
+          </dl>
+
+          <p class="case__links">
+            <a href="https://aguscamps.github.io/relay/" target="_blank" rel="noopener">The site</a>
+            <a href="https://www.figma.com/design/WsGrGoZcHLum76T56Tlj6U/Relay---Agustin-Campos" target="_blank" rel="noopener">The Figma file</a>
+          </p>
+          </div>
+
+          <ul class="tags">
+            <li>Content architecture</li><li>Proto-personas</li><li>UX writing</li>
+            <li>Nielsen heuristics</li><li>WCAG 2.2 AA</li><li>Figma</li><li>Claude Code</li>
+          </ul>
+          <p class="case__acciones">
+            <button class="case__abrir" type="button">View the full case</button>
+          </p>
+        </div>
+      </article>
+
       <!-- CASE 2 -->
-      <article class="case case--alt" id="case-supercarnes">
+      <article class="case" id="case-supercarnes">
         <div class="case__media">
           <figure>
             <img src="../../img/sc-mosaico.webp"
@@ -262,7 +405,7 @@
           </figure>
         </div>
         <div class="case__body">
-          <p class="case__num" aria-hidden="true">02</p>
+          <p class="case__num" aria-hidden="true">03</p>
           <p class="case__meta">Improntus · Client Super Carnes, Panama</p>
           <h3>Quick shop by weight or by unit</h3>
           <p class="case__resumen">A lot of information in very little space: the listing's product card shows the price in both units, the equivalence between them, the selector, the quantity and the total, without breaking the grid's readability.</p>
@@ -297,17 +440,17 @@
       </article>
 
       <!-- CASE 3 -->
-      <article class="case" id="case-pagotic">
+      <article class="case case--alt" id="case-pagotic">
         <div class="case__media">
           <figure>
             <video src="../../video/pagotic-rebrand.mp4" width="1280" height="720"
                    controls muted loop playsinline preload="metadata"></video>
-            <figcaption>Pago TIC — the transition from PayperTIC and +Simple to Pago TIC, made in
+            <figcaption>Pago TIC: the transition from PayperTIC and +Simple to Pago TIC, made in
               After Effects</figcaption>
           </figure>
         </div>
         <div class="case__body">
-          <p class="case__num" aria-hidden="true">03</p>
+          <p class="case__num" aria-hidden="true">04</p>
           <p class="case__meta">Pago TIC · Payments fintech · 2020–2021</p>
           <h3>The design system of a fintech</h3>
           <p class="case__resumen">The company's design system and everything built on it: checkout, back office, landing pages, mailings and the rename campaign artwork.</p>
@@ -350,7 +493,7 @@
       </article>
 
       <!-- CASE 4 -->
-      <article class="case case--alt" id="case-unicef">
+      <article class="case" id="case-unicef">
         <div class="case__media">
           <figure>
             <img src="../../img/unicef-mosaico.webp"
@@ -378,7 +521,7 @@
           </figure>
         </div>
         <div class="case__body">
-          <p class="case__num" aria-hidden="true">04</p>
+          <p class="case__num" aria-hidden="true">05</p>
           <p class="case__meta">Inmental Interactive · UNICEF · 2016–2020</p>
           <h3>Donating from a phone, without friction</h3>
           <p class="case__resumen">A mobile-first donation flow of few steps, with preset amounts and recurring giving offered within the same step, not afterwards.</p>
@@ -420,29 +563,29 @@
       </article>
 
       <!-- CASE 5 -->
-      <article class="case" id="case-multishan">
+      <article class="case case--alt" id="case-multishan">
         <div class="case__media case__media--mosaico">
           <figure>
             <img src="../../img/multishan-lobby.webp"
                  srcset="../../img/multishan-lobby-800.webp 800w, ../../img/multishan-lobby.webp 1600w" sizes="(max-width: 900px) 92vw, 640px" width="1600" height="1000" loading="lazy"
                  alt="Lobby of the virtual fair with signposted entrances across the space: exhibition, activities, auditorium, agenda, networking and information.">
-            <figcaption>Multishan — lobby, with the entrance to each area</figcaption>
+            <figcaption>Multishan: lobby, with the entrance to each area</figcaption>
           </figure>
           <figure>
             <img src="../../img/multishan-pabellon.webp"
                  srcset="../../img/multishan-pabellon-800.webp 800w, ../../img/multishan-pabellon.webp 1600w" sizes="(max-width: 900px) 92vw, 640px" width="1600" height="1000" loading="lazy"
                  alt="Pavilion of the virtual fair: an aisle with brand stands set up on both sides, under a metal roof structure.">
-            <figcaption>Multishan — exhibition pavilion</figcaption>
+            <figcaption>Multishan: exhibition pavilion</figcaption>
           </figure>
           <figure>
             <img src="../../img/multishan-stand.webp"
                  srcset="../../img/multishan-stand-800.webp 800w, ../../img/multishan-stand.webp 1600w" sizes="(max-width: 900px) 92vw, 640px" width="1600" height="1000" loading="lazy"
                  alt="Virtual stand of an engine brand: products on platforms with information and 360 view points spread around the space.">
-            <figcaption>Multishan — brand stand, with the interactive points</figcaption>
+            <figcaption>Multishan: brand stand, with the interactive points</figcaption>
           </figure>
         </div>
         <div class="case__body">
-          <p class="case__num" aria-hidden="true">05</p>
+          <p class="case__num" aria-hidden="true">06</p>
           <p class="case__meta">Inmental Interactive · Multishan, Spain · 2020</p>
           <h3>A trade fair without the fair</h3>
           <p class="case__resumen">Walkable halls with spatial navigation instead of a menu, to keep the logic of walking a trade fair that, in the middle of the COVID pandemic, could no longer be visited.</p>
@@ -484,7 +627,7 @@
       <div class="otros">
         <h3>Other work</h3>
         <p class="otros__intro">
-          Twelve years make for more than four projects. This is a selection of the rest:
+          Twelve years make for more than six projects. This is a selection of the rest:
           identity, graphics, apps and 3D.
         </p>
         <p class="otros__desliza">Swipe to see all seven pieces</p>
@@ -508,7 +651,7 @@
                  srcset="../../img/otros-herradura-600.webp 600w, ../../img/otros-herradura.webp 900w" sizes="(max-width: 720px) 78vw, (max-width: 900px) 44vw, 320px" width="900" height="900" loading="lazy"
                    alt="Illustrated logo for La Herradura: a baker with a hat and a horseshoe with wheat ears.">
               <figcaption>
-                <b>La Herradura — identity</b>
+                <b>La Herradura: identity</b>
                 Illustrated logo and brand manual. One of the identity projects from the graphic
                 design years.
               </figcaption>
@@ -533,7 +676,7 @@
                  srcset="../../img/otros-chevrolet-600.webp 600w, ../../img/otros-chevrolet.webp 900w" sizes="(max-width: 720px) 78vw, (max-width: 900px) 44vw, 320px" width="900" height="900" loading="lazy"
                    alt="Two ads from Chevrolet's Servicio 10K campaign, with maintenance and tyre promotions.">
               <figcaption>
-                <b>Chevrolet — Servicio 10K</b>
+                <b>Chevrolet: Servicio 10K</b>
                 Aftersales campaign for the official workshop network: promotional ads for outdoor
                 and point of sale.
               </figcaption>
@@ -595,8 +738,8 @@
       <div class="cols4">
         <div>
           <h3>I translate the brief, I do not transcribe it</h3>
-          <p>I take part in the client meetings and turn what they ask for — which often arrives
-            vague or contradictory — into something concrete and bounded. That translation is half
+          <p>I take part in the client meetings and turn what they ask for, which often arrives
+            vague or contradictory, into something concrete and bounded. That translation is half
             the design work and is usually done badly, or not at all.</p>
         </div>
         <div>
@@ -613,10 +756,11 @@
             system scales across several brands without redesigning screen by screen.</p>
         </div>
         <div>
-          <h3>I review on the device, not in the mockup</h3>
-          <p>An interface fails at the intermediate breakpoint, with a product name longer than in
-            the mockup, in the older browser. That is what I test before calling anything finished,
-            on a real screen and not by shrinking a window.</p>
+          <h3>I review with eyes that are not mine</h3>
+          <p>Before delivering, four agents I wrote in Claude Code review the design against
+            Nielsen&#8217;s heuristics, WCAG 2.2 AA, UX writing guidelines and the brief. They only
+            report: every finding is mine to judge. And I test it on the device, not by shrinking
+            a window.</p>
         </div>
       </div>
     </div>
@@ -629,7 +773,8 @@
       <dl class="stack">
         <dt>Interface</dt>
         <dd>Figma · UI/UX · design systems and UI kits · style guides · prototyping ·
-          responsive design · accessibility</dd>
+          responsive design · accessibility (WCAG 2.2 AA) · Nielsen heuristics ·
+          UX writing · proto-personas</dd>
 
         <dt>Graphics</dt>
         <dd>Brand identity · brand manuals · editorial design · print and point-of-sale pieces ·
@@ -640,12 +785,17 @@
           stands, displays and objects for printing</dd>
 
         <dt>Implementation</dt>
-        <dd>HTML5 · CSS3 · LESS · responsive markup · Magento 2 / Adobe Commerce ·
-          Claude Code (custom agents and skills to translate Figma into code)</dd>
+        <dd>HTML5 · CSS3 · LESS · responsive markup · Magento 2 / Adobe Commerce</dd>
+
+        <dt>Applied AI</dt>
+        <dd>Claude Code · custom AI agents that review heuristics, accessibility and UX writing ·
+          skills · Figma MCP (Model Context Protocol)</dd>
+
+        <dt>Studying</dt>
+        <dd>React</dd>
 
         <dt>Languages</dt>
-        <dd>Native Spanish · English at B2, upper intermediate: conversation, technical
-          documentation and written communication</dd>
+        <dd>Native Spanish · English at B2, upper intermediate: spoken and written, including technical documentation</dd>
       </dl>
     </div>
   </section>
@@ -686,9 +836,9 @@
       <div class="formacion">
         <h3>Education</h3>
         <ul>
-          <li><b>BA in Graphic Design and Visual Communication</b> — UCES, 2009–2014</li>
-          <li><b>UX/UI Design</b> — Coderhouse, 2021 · Top 10 Performers distinction</li>
-          <li><b>Adobe Certified Expert — Adobe Commerce Front End Developer</b> — Adobe,
+          <li><b>BA in Graphic Design and Visual Communication</b> · UCES, 2009–2014</li>
+          <li><b>UX/UI Design</b> · Coderhouse, 2021 · Top 10 Performers distinction</li>
+          <li><b>Adobe Certified Expert: Adobe Commerce Front End Developer</b> · Adobe,
             revalidated in January 2026
             <a href="https://certification.adobe.com/credential/verify/62203fce-1300-43aa-aa28-fe6fe5e96310" target="_blank" rel="noopener">verify</a></li>
         </ul>
@@ -766,11 +916,5 @@
 
 <script src="../../js/main.js" defer></script>
 
-<!-- Analítica sin cookies. Para activarla: crear la cuenta gratuita en https://www.goatcounter.com,
-     reemplazar TU-CODIGO por el código del sitio y descomentar. No usa cookies, así que no
-     requiere banner de consentimiento.
-<script data-goatcounter="https://TU-CODIGO.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
--->
 </body>
 </html>
