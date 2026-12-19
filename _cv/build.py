@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Arma los cuatro CV en PDF a partir de este archivo.
 
-    python3 _cv/build.py
+    python3 _cv/build.py            (los cuatro CV y las dos cartas)
+    python3 _cv/build.py cartas     (solo las cartas)
 
 Genera _cv/html/*.html (para revisar en el navegador) y los PDF en cv/,
 que son los que enlaza el portfolio. Usa Chrome sin ventana para imprimir.
@@ -554,6 +555,88 @@ CVS = {
 }
 
 
+# ── Cartas de presentación ─────────────────────────────────────────────────
+# No van al sitio: salen en _cv/cartas/. El primer párrafo es el que se adapta
+# a cada aviso (empresa, puesto y por qué).
+
+CARTA_CSS = """
+.carta { font-size: 10pt; line-height: 1.6; max-width: 165mm; }
+.carta p { margin: 0 0 9pt; }
+.carta .firma { margin-top: 16pt; }
+.carta .firma b { display: block; color: #123c4a; }
+"""
+
+CARTAS = {
+    "Carta-Agustin-Campos-ES": ("es", "Diseñador UI/UX y Frontend Developer · Magento 2 / Adobe Commerce",
+                                "aguscamps.github.io/portfolio", [
+        "Estimado equipo de selección:",
+        "Me dirijo a ustedes para presentar mi candidatura. Soy diseñador UI/UX y desarrollador "
+        "frontend, con doce años de trayectoria en diseño digital y los últimos cinco dedicados a "
+        "e-commerce sobre Magento 2 / Adobe Commerce.",
+        "En Improntus desarrollé el frontend de más de veinte tiendas para marcas del retail de "
+        "Argentina, Brasil, Chile, Perú, México y Colombia. Para New Balance Chile y Sparta diseñé "
+        "la interfaz en Figma y desarrollé el theme desde cero, desde la definición con el cliente "
+        "hasta la puesta en producción. También creé el theme base de la agencia para reducir los "
+        "tiempos de maquetado del equipo, lideré ese proyecto con tres desarrolladores y coordiné "
+        "las 42 auditorías de frontend con las que el área comercial sustentaba sus propuestas.",
+        "Trabajo sin traspaso entre diseño y desarrollo: la misma persona que define la interfaz "
+        "la lleva a código, de modo que cada decisión se toma sabiendo qué es implementable. Uso "
+        "Claude Code con agentes propios, conectados a Figma por MCP, para la primera versión y la "
+        "primera revisión; qué queda y qué se corrige lo decido yo. Un ejemplo reciente es Relay, "
+        "una landing B2B que diseñé como desafío para Avature: la probé en un prototipo funcional "
+        "en código y, antes de entregarla, cuatro agentes que escribí la revisaron contra las "
+        "heurísticas de Nielsen, WCAG 2.2 AA, pautas de UX writing y el brief.",
+        "Soy Adobe Certified Expert: Adobe Commerce Front End Developer y tengo nivel de inglés B2. "
+        "En mi portfolio, aguscamps.github.io/portfolio, están los casos con el detalle de cada "
+        "proceso.",
+        "Quedo a disposición para conversar sobre cómo puedo aportar a su equipo.",
+    ], "Saludos cordiales,"),
+    "Carta-Agustin-Campos-EN": ("en", "UI/UX Designer and Frontend Developer · Magento 2 / Adobe Commerce",
+                                "aguscamps.github.io/portfolio/en", [
+        "Dear Hiring Team,",
+        "I am writing to apply for a position with your team. I am a UI/UX designer and frontend "
+        "developer with twelve years in digital design, the last five focused on e-commerce on "
+        "Magento 2 / Adobe Commerce.",
+        "At Improntus I built the frontend of more than twenty stores for retail brands in "
+        "Argentina, Brazil, Chile, Peru, Mexico and Colombia. For New Balance Chile and Sparta I "
+        "designed the interface in Figma and built the theme from scratch, from client definition "
+        "to production release. I also created the agency&#8217;s base theme to cut markup time "
+        "across the team, led that project with three developers, and coordinated the 42 frontend "
+        "audits the sales team used to back its proposals.",
+        "I work with no handoff between design and development: the person who defines the "
+        "interface is the one who codes it, so every decision is made knowing what is buildable. "
+        "I use Claude Code with my own agents, connected to Figma through MCP, for the first "
+        "version and the first review; what stays and what gets fixed is my call. A recent example "
+        "is Relay, a B2B landing page I designed as a challenge for Avature: I tested it in a "
+        "working code prototype and, before delivery, four agents I wrote reviewed it against "
+        "Nielsen&#8217;s heuristics, WCAG 2.2 AA, UX writing guidelines and the brief.",
+        "I am an Adobe Certified Expert: Adobe Commerce Front End Developer, and my English is at "
+        "B2 level. My portfolio, aguscamps.github.io/portfolio/en, walks through each case and its "
+        "process.",
+        "I would welcome the chance to talk about how I can contribute to your team.",
+    ], "Kind regards,"),
+}
+
+
+def armar_cartas():
+    salida = os.path.join(AQUI, "cartas")
+    os.makedirs(salida, exist_ok=True)
+    for nombre, (lang, rol, web, parrafos, cierre) in CARTAS.items():
+        cuerpo = ('<div class="carta">' + "".join(f"<p>{p}</p>" for p in parrafos) +
+                  f'<p class="firma">{cierre}<b>Agustín Campos</b></p></div>')
+        html = PLANTILLA.format(lang=lang, titulo="Agustín Campos · Carta", css=CSS + CARTA_CSS,
+                                rol=rol, web=web, cuerpo=cuerpo)
+        ruta = os.path.join(AQUI, "html", nombre + ".html")
+        with open(ruta, "w", encoding="utf-8") as f:
+            f.write(html)
+        pdf = os.path.join(salida, nombre + ".pdf")
+        subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--no-pdf-header-footer",
+                        "--allow-file-access-from-files", "--virtual-time-budget=3000",
+                        f"--print-to-pdf={pdf}", "file://" + ruta],
+                       check=True, capture_output=True)
+        print("ok", pdf)
+
+
 def main(filtro=None):
     os.makedirs(os.path.join(AQUI, "html"), exist_ok=True)
     for nombre, (lang, rol, web, cuerpo) in CVS.items():
@@ -573,4 +656,10 @@ def main(filtro=None):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else None)
+    arg = sys.argv[1] if len(sys.argv) > 1 else None
+    if arg == "cartas":
+        armar_cartas()
+    else:
+        main(arg)
+        if arg is None:
+            armar_cartas()
