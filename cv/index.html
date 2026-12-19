@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descargables | Agustín Campos</title>
+<!-- Página de uso propio: sin enlaces desde el sitio, fuera de los buscadores
+     y sin Analytics ni Clarity, para que las visitas propias no ensucien los datos.
+     Los PDF se regeneran con: python3 _cv/build.py -->
+<meta name="robots" content="noindex, nofollow">
+<style>
+  @font-face { font-family: 'Manrope'; font-weight: 200 800; font-display: swap;
+    src: url(../fonts/manrope-latin.woff2) format('woff2'); }
+  :root { --deep: #10394a; --accent: #1f9db8; --line: #dfe5e8; --bg: #fdfcfa; --soft: #f2f5f6; --ink: #131b21; --ink-2: #55626b; }
+  @media (prefers-color-scheme: dark) {
+    :root { --deep: #9fdfee; --accent: #62d0e8; --line: #1e262d; --bg: #07090c; --soft: #0e1318; --ink: #f2eee8; --ink-2: #9aa5ad; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1rem/1.5 'Manrope', system-ui, sans-serif; }
+  main { max-width: 44rem; margin: 0 auto; padding: clamp(2rem, 6vw, 4rem) 1.25rem; }
+  h1 { margin: 0 0 .25rem; font-size: 1.75rem; color: var(--deep); }
+  .intro { margin: 0 0 2.5rem; color: var(--ink-2); }
+  h2 { margin: 2rem 0 .75rem; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-2); }
+  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
+  li { display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    padding: .9rem 1.1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--soft); }
+  li span { font-weight: 600; }
+  li small { display: block; font-weight: 400; color: var(--ink-2); font-size: .85rem; }
+  .botones { display: flex; gap: .5rem; flex-shrink: 0; }
+  a.btn { display: inline-block; padding: .45rem .9rem; border-radius: 999px; border: 1px solid var(--deep);
+    color: var(--deep); font-weight: 600; font-size: .9rem; text-decoration: none; }
+  a.btn:hover, a.btn:focus-visible { background: var(--deep); color: var(--bg); }
+  a.btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  @media (max-width: 480px) { li { flex-direction: column; align-items: flex-start; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Descargables</h1>
+  <p class="intro">CV y cartas de presentación, en español y en inglés.</p>
+
+  <h2>CV</h2>
+  <ul>
+    <li><span>Frontend Developer<small>Perfil frontend, Magento 2 / Adobe Commerce</small></span>
+      <span class="botones">
+        <a class="btn" href="CV-Agustin-Campos-ES.pdf" download>Español</a>
+        <a class="btn" href="CV-Agustin-Campos-EN.pdf" download>English</a>
+      </span></li>
+    <li><span>Diseñador UI/UX<small>Perfil de diseño</small></span>
+      <span class="botones">
+        <a class="btn" href="CV-Agustin-Campos-Diseno-ES.pdf" download>Español</a>
+        <a class="btn" href="CV-Agustin-Campos-Diseno-EN.pdf" download>English</a>
+      </span></li>
+  </ul>
+
+  <h2>Carta de presentación</h2>
+  <ul>
+    <li><span>Carta general<small>Adaptar el primer párrafo a cada aviso</small></span>
+      <span class="botones">
+        <a class="btn" href="Carta-Agustin-Campos-ES.pdf" download>Español</a>
+        <a class="btn" href="Carta-Agustin-Campos-EN.pdf" download>English</a>
+      </span></li>
+  </ul>
+</main>
+</body>
+</html>

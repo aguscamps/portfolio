@@ -556,8 +556,9 @@ CVS = {
 
 
 # ── Cartas de presentación ─────────────────────────────────────────────────
-# No van al sitio: salen en _cv/cartas/. El primer párrafo es el que se adapta
-# a cada aviso (empresa, puesto y por qué).
+# Salen en cv/, junto a los CV, y se descargan desde aguscamps.github.io/portfolio/cv/
+# (página sin enlaces ni indexación). El primer párrafo es el que se adapta a cada
+# aviso (empresa, puesto y por qué).
 
 CARTA_CSS = """
 .carta { font-size: 10pt; line-height: 1.6; max-width: 165mm; }
@@ -619,7 +620,7 @@ CARTAS = {
 
 
 def armar_cartas():
-    salida = os.path.join(AQUI, "cartas")
+    salida = os.path.join(RAIZ, "cv")
     os.makedirs(salida, exist_ok=True)
     for nombre, (lang, rol, web, parrafos, cierre) in CARTAS.items():
         cuerpo = ('<div class="carta">' + "".join(f"<p>{p}</p>" for p in parrafos) +
